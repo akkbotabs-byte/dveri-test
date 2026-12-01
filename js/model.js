@@ -29,17 +29,11 @@
   /* Свайп по главному фото гасит следующий за ним клик по ссылке-зуму */
   var swiped = false;
 
-  /* Галерея по цвету: выбранный свотч оставляет только кадры своей
-     отделки (у кадров — c из models.json); до выбора цвета и у отделок
-     без кадров показывается полный (дефолтный) набор. */
-  var filterColor = null;
+  var coverIndex = current;
+  var galleryIndices = photos.map(function (_, index) { return index; });
 
   function visibleIdxs() {
-    var out = [];
-    photos.forEach(function (p, i) {
-      if (!filterColor || p.c === filterColor) { out.push(i); }
-    });
-    return out.length ? out : photos.map(function (p, i) { return i; });
+    return galleryIndices;
   }
 
   /* Скрываем кнопку листания. Если она сейчас в фокусе, фокус уводим на
@@ -85,15 +79,25 @@
     updateNav();
   }
 
-  function applyFilter(color) {
-    filterColor = (color && photos.some(function (p) { return p.c === color; }))
-      ? color : null;
+  function applyFilter(color, glass) {
+    var colorChip = chipList.find(function (chip) { return chip.dataset.color === color; });
+    var galleryColor = colorChip && colorChip.dataset.galleryColor || color;
+    var matchingColor = photos.map(function (_, index) { return index; })
+      .filter(function (index) { return !galleryColor || photos[index].c === galleryColor; });
+    var matchingGlass = glass ? matchingColor.filter(function (index) {
+      return photos[index].g === glass;
+    }) : matchingColor;
+    galleryIndices = matchingGlass.length ? matchingGlass
+      : (matchingColor.length ? matchingColor : [coverIndex]);
+    if (glassNote) { glassNote.hidden = !glass || matchingGlass.length > 0; }
     thumbs.forEach(function (t, k) {
-      t.hidden = Boolean(filterColor) && photos[k].c !== filterColor;
+      t.hidden = galleryIndices.indexOf(k) === -1;
     });
-    /* Текущий кадр выпал из фильтра — переключаемся на первый доступный */
-    var vis = visibleIdxs();
-    if (vis.indexOf(current) === -1) { show(vis[0]); }
+    if (!color && !glass) {
+      show(coverIndex);
+    } else if (galleryIndices.indexOf(current) === -1) {
+      show(galleryIndices[0]);
+    }
     updateNav();
   }
 
@@ -255,10 +259,10 @@
     };
     set('.kit-pol-sum', k.polf);
     set('.kit-kor-name', k.korn);
-    set('.kit-kor-math', '3 × ' + k.korf);
+    set('.kit-kor-math', '3 шт. × ' + k.korf);
     set('.kit-kor-sum', k.kortf);
     set('.kit-nal-name', k.naln);
-    set('.kit-nal-math', '5 × ' + k.nalf);
+    set('.kit-nal-math', '5 шт. × ' + k.nalf);
     set('.kit-nal-sum', k.naltf);
     set('.kit-total-sum', k.totalf);
   }
@@ -309,16 +313,6 @@
     return out;
   }
 
-  function photoFor(color, glass) {
-    var i;
-    if (glass) {
-      for (i = 0; i < photos.length; i++) {
-        if (photos[i].g === glass && (!color || photos[i].c === color)) { return i; }
-      }
-    }
-    return -1;
-  }
-
   function applyIdxs(idxs) {
     /* Цена «от» — минимум по выбранной паре цвет×стекло */
     var best = null;
@@ -332,7 +326,7 @@
     });
   }
 
-  function updateCombo(colorChip) {
+  function updateCombo() {
     /* Стекло, недоступное в выбранном цвете, гасим; выбранное — сбрасываем */
     if (activeGlass && !comboIdxs(activeColor, activeGlass).length) {
       activeGlass = null;
@@ -353,14 +347,7 @@
     } else {
       applyIdxs(comboIdxs(activeColor, activeGlass));
     }
-    /* Фото: сперва пара цвет×стекло, затем первое фото цвета;
-       нет фото выбранного остекления — пометка «фото уточняется» */
-    var pi = photoFor(activeColor, activeGlass);
-    if (glassNote) { glassNote.hidden = !(activeGlass && pi === -1); }
-    if (pi === -1 && colorChip && colorChip.dataset.photo) {
-      pi = parseInt(colorChip.dataset.photo, 10) || 0;
-    }
-    if (pi !== -1) { show(pi); }
+    applyFilter(activeColor, activeGlass);
   }
 
   chipList.forEach(function (chip) {
@@ -374,24 +361,18 @@
       if (nophotoNote) {
         nophotoNote.hidden = wasActive || !chip.hasAttribute('data-nophoto');
       }
-      /* Галерея по цвету: у отделки с фото — только её кадры;
-         data-nophoto — дефолтный набор (пометка «фото уточняется») */
-      applyFilter((wasActive || chip.hasAttribute('data-nophoto'))
-        ? null : chip.dataset.color);
       /* Выбранный цвет для фильтра строк комплекта (плитка «Комплект»
          пересчитается в updatePriceHeader -> updateKit) */
       kitColor = wasActive ? null : (chip.dataset.color || null);
       if (combo) {
         activeColor = wasActive ? null : (chip.dataset.color || null);
-        updateCombo(wasActive ? null : chip);
+        updateCombo();
         return;
       }
+      applyFilter(kitColor, null);
       if (wasActive) {
         resetPrice();
         return;
-      }
-      if (chip.dataset.photo) {
-        show(parseInt(chip.dataset.photo, 10) || 0);
       }
       if (priceLabel && chip.dataset.pricef) {
         fadeSwap(priceLabel, 'от ' + chip.dataset.pricef);
@@ -408,11 +389,7 @@
       g.addEventListener('click', function () {
         if (g.disabled) { return; }
         activeGlass = (activeGlass === g.dataset.glass) ? null : g.dataset.glass;
-        var colorChip = null;
-        chipList.forEach(function (c) {
-          if (c.getAttribute('aria-pressed') === 'true') { colorChip = c; }
-        });
-        updateCombo(colorChip);
+        updateCombo();
       });
     });
   }
@@ -937,6 +914,20 @@
        сброса) — 800 или первый размер варианта. */
     var kitBtn = document.querySelector('.cart-add-kit');
     if (kitBtn && kitData && window.DSDCart) {
+      kitPop.querySelectorAll('[data-kit-item]').forEach(function (button) {
+        button.addEventListener('click', function () {
+          if (!kitBest) { return; }
+          var item = kitBest[button.dataset.kitItem];
+          var variant = cartData.variants[kitBest.vi];
+          var color = (kitColor && variant.colors.indexOf(kitColor) !== -1)
+            ? kitColor : variant.colors[0];
+          window.DSDCart.add([{
+            id: item.id, n: item.n, v: item.v + ' · в цвет полотна: ' + colorLabel(color),
+            p: item.p, q: 1
+          }]);
+          window.DSDCart.flash(button);
+        });
+      });
       kitBtn.addEventListener('click', function () {
         var best = kitBest;
         if (!best) { return; }

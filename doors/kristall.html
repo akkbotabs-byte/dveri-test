@@ -27,7 +27,7 @@
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-name" href="../index.html">Магазин дверей</a>
+    <a class="site-name" href="../index.html">Магазин дверей <span>Санкт-Петербург</span></a>
     <nav class="site-nav" id="site-nav" aria-label="Основное меню">
       <div class="nav-links">
         <a href="../index.html">Каталог</a>
@@ -98,10 +98,10 @@
         <p class="model-short">Глухая дверь с классическим двухфилёнчатым рисунком полотна. Покрытие — эмаль в трёх оттенках: Белый, Серый и Шампань.</p>
 <div class="model-colors">
   <h2>Отделки</h2>
-  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-photo="0" data-variants="0" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button>
-<button type="button" class="swatch-chip" data-color="серый" data-cslug="sery" data-photo="1" data-variants="0" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Серый"><span class="swatch" style="background:#C0C1C3" title="Серый" aria-hidden="true"></span>Серый</button>
-<button type="button" class="swatch-chip" data-color="шампань" data-cslug="shampan" data-photo="2" data-variants="0" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Шампань"><span class="swatch" style="background:#C9BFB4" title="Шампань" aria-hidden="true"></span>Шампань</button></div>
-  <p class="muted swatch-nophoto-note" hidden>Фото этой отделки уточняется — показано ближайшее по цвету.</p>
+  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-variants="0" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button>
+<button type="button" class="swatch-chip" data-color="серый" data-cslug="sery" data-variants="0" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Серый"><span class="swatch" style="background:#C0C1C3" title="Серый" aria-hidden="true"></span>Серый</button>
+<button type="button" class="swatch-chip" data-color="шампань" data-cslug="shampan" data-variants="0" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Шампань"><span class="swatch" style="background:#C9BFB4" title="Шампань" aria-hidden="true"></span>Шампань</button></div>
+  <p class="muted swatch-nophoto-note" hidden>Фото выбранной отделки пока нет. Показано фото модели в другой отделке.</p>
 </div>
 
 <div class="model-price">
@@ -123,12 +123,16 @@
               </div>
               <ul class="kit-rows">
                 <li class="kit-row"><span class="kit-row-name">1 шт · Полотно</span><span class="kit-row-math"></span><span class="kit-row-sum kit-pol-sum">8 337 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">3 шт · <span class="kit-kor-name">Коробка телескоп, эмаль</span></span><span class="kit-row-math kit-kor-math">3 × 1 130 ₽</span><span class="kit-row-sum kit-kor-sum">3 390 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">5 шт · <span class="kit-nal-name">Наличник телескоп, эмаль</span></span><span class="kit-row-math kit-nal-math">5 × 725 ₽</span><span class="kit-row-sum kit-nal-sum">3 625 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-kor-name">Коробка телескоп, эмаль</span><span class="kit-row-math kit-kor-math">3 шт. × 1 130 ₽</span><span class="kit-row-sum kit-kor-sum">3 390 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-nal-name">Наличник телескоп, эмаль</span><span class="kit-row-math kit-nal-math">5 шт. × 725 ₽</span><span class="kit-row-sum kit-nal-sum">3 625 ₽</span></li>
               </ul>
               <p class="kit-total"><span>Итого</span><strong class="kit-total-sum">15 352 ₽</strong></p>
               <p class="kit-formula">Комплект = полотно + коробка 3 шт + наличники 5 шт (обе стороны).</p>
               <button type="button" class="btn btn--primary btn--wide cart-add-kit">Комплект в корзину</button>
+              <div class="kit-individual">
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="korItem">Коробка · 1 шт.</button>
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="nalItem">Наличник · 1 шт.</button>
+              </div>
             </div>
           </div>
           <p class="price-dims">Размеры: 600–900 × 2000; укороченные 550/600 × 1900.</p>
@@ -138,7 +142,7 @@
 <button type="button" class="size-chip" data-size="600" aria-pressed="false"><span class="size-dim">600 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="700" aria-pressed="false"><span class="size-dim">700 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="800" aria-pressed="true"><span class="size-dim">800 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
-<button type="button" class="size-chip" data-size="900" aria-pressed="false"><span class="size-dim">900 × 2000</span><span class="size-stock size-stock--out">под заказ</span></button>
+<button type="button" class="size-chip" data-size="900" aria-pressed="false"><span class="size-dim">900 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="550u" aria-pressed="false"><span class="size-dim">550 × 1900</span><span class="size-stock size-stock--out">под заказ</span></button>
 <button type="button" class="size-chip" data-size="600u" aria-pressed="false"><span class="size-dim">600 × 1900</span><span class="size-stock size-stock--out">под заказ</span></button>
           </div>
@@ -152,13 +156,17 @@
           </div>
           <p class="price-phone">Или по телефону: <a class="nowrap" href="tel:+79932689322">+7 993 268-93-22</a></p>
         </div>
+        <div class="model-help">
+          <a href="#furnitura">Погонаж к этой двери</a>
+          <details>
+            <summary>Как сделать замеры</summary>
+            <p>Измерьте ширину и высоту готового проёма в трёх местах и запишите наименьшие значения. Измерьте толщину стены в нескольких местах. Перед заказом передайте размеры менеджеру, чтобы он подобрал полотно, коробку и доборы.</p>
+            <a href="#zayavka">Заказать замер</a>
+          </details>
+        </div>
       </div>
     </div>
 
-<!-- Допродажа «С этим товаром покупают» сразу под галереей и блоком цены:
-     фурнитура за штуку и ссылка на погонаж (решение владельцев 14.08.2026 —
-     «как у Невы»). Стоит ВЫШЕ «Особенностей», иначе допродажа уезжает
-     от цены. Таблица цен полотна — ниже, в «Вариантах и ценах» -->
 <section class="model-variants needs" id="furnitura" aria-label="С этим товаром покупают">
   <h2>С этим товаром покупают</h2>
   <p class="price-sizes">Дверь ставят в сборе: к полотну нужны коробка и наличники, а на полотно — ручка, защёлка и петли. Всё продаётся поштучно — добавляйте в корзину, что нужно.</p>
@@ -205,39 +213,19 @@
   </div>
 </section>
 
-<section class="model-features" aria-label="Особенности">
-  <h2>Особенности</h2>
-  <ul><li>Классический двухфилёнчатый рисунок полотна</li><li>Покрытие — эмаль, три оттенка: Белый, Серый, Шампань</li><li>Только глухое полотно (ПГ) — без остекления</li><li>Телескопический погонаж в эмали того же цвета</li><li>Типовая ширина полотна — от 600 до 900 мм</li><li>Точный размер и комплектация подбираются при замере</li></ul>
-</section>
-
-<section class="model-variants" id="varianty" aria-label="Варианты и цены">
-  <h2>Варианты и цены</h2>
-  <p class="price-sizes muted">Наличие обновлено 27.10.2026.</p>
-  <div class="table-wrap">
-  <table class="price-table">
-    <thead><tr><th scope="col">Вариант</th><th scope="col">Цена за полотно</th></tr></thead>
-    <tbody>
-<tr><td>Полотно Кристалл, Эмаль, ПГ — Белый, Серый, Шампань<br><span class="stock-line stock-line--in">В наличии: 600, 700, 800</span></td><td class="price-cell">8 337 ₽</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="price-sizes muted" data-facing="emal">Погонаж к этой модели: окрашенный телескопический погонаж — к полотнам в эмали.</p>
-  <p class="price-sizes muted">Цена указана за дверное полотно. Коробка, наличники и доборы подбираются отдельно (раздел «Погонаж»).</p>
-</section>
-
     <div class="model-details">
-      <section class="model-specs" aria-label="Характеристики">
-        <h2>Характеристики</h2>
+      <details class="model-specs">
+        <summary>Характеристики</summary>
         <table class="specs-table">
           <tbody>
 <tr><th scope="row">Конструкция</th><td>скиновая</td></tr>
 <tr><th scope="row">Покрытие</th><td>Эмаль (Белый, Серый, Шампань)</td></tr>
 <tr><th scope="row">Варианты полотна</th><td>глухое (ПГ)</td></tr>
 <tr><th scope="row">Цвета</th><td>Белый, Серый, Шампань</td></tr>
-<tr><th scope="row">Типовые размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
+<tr><th scope="row">Размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
           </tbody>
         </table>
-      </section>
+      </details>
       <section class="model-desc" aria-label="Описание">
         <h2>О модели</h2>
 <p>Кристалл — глухая межкомнатная дверь с классическим рисунком полотна: две филёнки, вытянутая верхняя и короткая нижняя, обведены мягким профилем. Выпускается только в глухом исполнении (ПГ), без остекления. Покрытие — эмаль в трёх цветах: Белый, Серый и Шампань.</p>
@@ -249,7 +237,7 @@
       <div class="lead-inner">
         <div class="lead-copy">
           <h2>Рассчитать комплект — «Кристалл»</h2>
-          <p>Оставьте телефон или напишите в Telegram: посчитаем полотно, коробку и наличники и перезвоним.</p>
+          <p>Оставьте телефон или <a href="https://t.me/doors_fabrika">напишите в Telegram</a>.</p>
         </div>
 <div class="form-col">
 <form class="lead-form" method="post" action="#" id="model-form" data-model="Кристалл">
@@ -319,10 +307,10 @@
     </div>
   </div>
 </article>
-<article class="card" data-glazing="pg" data-facing="emal" data-colors="bely sery shampan" data-fc="emal:bely emal:sery emal:shampan" data-name="Моно" data-price="8337" data-img-default="../assets/cards/mono.jpg" data-alt-default="Дверь Моно в белой эмали, глухое полотно с алюминиевым кантом" data-img-bely="../assets/cards/mono--bely.jpg" data-alt-bely="Дверь Моно в белой эмали, глухое полотно с алюминиевым кантом" data-img-sery="../assets/cards/mono--sery.jpg" data-alt-sery="Дверь Моно в серой эмали (NCS 1500-N), глухое полотно" data-img-shampan="../assets/cards/mono--shampan.jpg" data-alt-shampan="Дверь Моно в эмали цвета шампань (NCS 2005-Y50R), глухое полотно" data-pricef-default="8 337 ₽" data-pricef-bely="8 337 ₽" data-pricef-sery="8 337 ₽" data-pricef-shampan="8 337 ₽" data-stock="0">
+<article class="card" data-glazing="pg" data-facing="emal" data-colors="bely sery shampan" data-fc="emal:bely emal:sery emal:shampan" data-name="Моно" data-price="8337" data-img-default="../assets/cards/mono.jpg" data-alt-default="Дверь Моно в белой эмали, глухое полотно с алюминиевым кантом" data-img-bely="../assets/cards/mono--bely.jpg" data-alt-bely="Дверь Моно в белой эмали, глухое полотно с алюминиевым кантом" data-img-sery="../assets/cards/mono--sery.jpg" data-alt-sery="Дверь Моно в серой эмали (NCS 1500-N), глухое полотно" data-img-shampan="../assets/cards/mono--shampan.jpg" data-alt-shampan="Дверь Моно в эмали цвета шампань (NCS 2005-Y50R), глухое полотно" data-pricef-default="8 337 ₽" data-pricef-bely="8 337 ₽" data-pricef-sery="8 337 ₽" data-pricef-shampan="8 337 ₽" data-stock="1">
   <div class="card-media">
     <img src="../assets/cards/mono.jpg" alt="Дверь Моно в белой эмали, глухое полотно с алюминиевым кантом" width="600" height="800" loading="lazy">
-    <div class="card-badges"><span class="badge" title="ПГ — глухое полотно">ПГ</span><span class="badge badge--stock-out">Под заказ</span></div>
+    <div class="card-badges"><span class="badge" title="ПГ — глухое полотно">ПГ</span><span class="badge badge--stock-in">В наличии</span></div>
   </div>
   <div class="card-body">
     <h3 class="card-title"><a href="../doors/mono.html">Моно</a></h3>
@@ -423,7 +411,7 @@
 </div>
 <script type="application/json" id="gallery-data">[{"src": "../assets/img/kristall/01-kristall-pg-belyy.jpg", "alt": "Межкомнатная дверь Кристалл, глухое полотно с двумя филёнками, Белый цвет", "w": 760, "h": 1600, "c": "белый"}, {"src": "../assets/img/kristall/02-kristall-pg-seryy.jpg", "alt": "Межкомнатная дверь Кристалл, глухое полотно с двумя филёнками, Серый цвет", "w": 760, "h": 1600, "c": "серый"}, {"src": "../assets/img/kristall/03-kristall-pg-shampan.jpg", "alt": "Межкомнатная дверь Кристалл, глухое полотно с двумя филёнками, цвет Шампань", "w": 760, "h": 1600, "c": "шампань"}]</script>
 
-<script type="application/json" id="cart-data">{"slug": "kristall", "name": "Кристалл", "variants": [{"colors": ["белый", "серый", "шампань"], "g": "pg", "gid": "pg", "price": 8337, "pricef": "8 337 ₽", "label": "ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely", "серый": "sery", "шампань": "shampan"}, "cname": {"белый": "Белый", "серый": "Серый", "шампань": "Шампань"}, "stock": {"белый|pg": ["600", "700", "800"], "серый|pg": ["600", "700"], "шампань|pg": ["600", "700", "800"]}}</script>
+<script type="application/json" id="cart-data">{"slug": "kristall", "name": "Кристалл", "variants": [{"colors": ["белый", "серый", "шампань"], "g": "pg", "gid": "pg", "price": 8337, "pricef": "8 337 ₽", "label": "ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely", "серый": "sery", "шампань": "shampan"}, "cname": {"белый": "Белый", "серый": "Серый", "шампань": "Шампань"}, "stock": {"белый|pg": ["600", "700", "800", "900"], "серый|pg": ["600", "700", "800"], "шампань|pg": ["600", "700", "800"]}}</script>
 <script type="application/json" id="kit-data">[{"colors": ["белый", "серый", "шампань"], "g": "pg", "vi": 0, "pol": 8337, "polf": "8 337 ₽", "kor": 1130, "korf": "1 130 ₽", "kortf": "3 390 ₽", "korn": "Коробка телескоп, эмаль", "nal": 725, "nalf": "725 ₽", "naltf": "3 625 ₽", "naln": "Наличник телескоп, эмаль", "total": 15352, "totalf": "15 352 ₽", "korItem": {"id": "p:korobka:emal:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический эмаль (окраш.)", "p": 1130}, "nalItem": {"id": "p:nalichnik:emal:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический эмаль (окраш.)", "p": 725}}]</script>
 
 </main>

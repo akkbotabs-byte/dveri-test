@@ -90,7 +90,9 @@
      чип подсвечен, только когда в фильтре выбрана ровно его отделка
      (несколько галочек в чекбоксах — активен только сам фильтр). ---- */
   var facingTabs = Array.prototype.slice.call(
-    document.querySelectorAll('.facing-tab'));
+    document.querySelectorAll('.facing-tab[data-facing]'));
+  var quickFilters = Array.prototype.slice.call(
+    document.querySelectorAll('[data-quick-filter]'));
   var facingInputs = Array.prototype.slice.call(
     form.querySelectorAll('input[name="facing"]'));
 
@@ -101,7 +103,21 @@
       var on = v ? (vals.length === 1 && vals[0] === v) : vals.length === 0;
       tab.setAttribute('aria-pressed', String(on));
     });
+    quickFilters.forEach(function (tab) {
+      var on = checked(tab.dataset.quickFilter).some(function (input) {
+        return input.value === tab.dataset.value;
+      });
+      tab.setAttribute('aria-pressed', String(on));
+    });
   }
+
+  quickFilters.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var input = form.querySelector('input[name="' + tab.dataset.quickFilter +
+        '"][value="' + tab.dataset.value + '"]');
+      if (input) { input.checked = !input.checked; apply(); }
+    });
+  });
 
   facingTabs.forEach(function (tab) {
     tab.addEventListener('click', function () {

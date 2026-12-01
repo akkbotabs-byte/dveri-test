@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-10-27 12:00">
+<yml_catalog date="2026-12-01 12:00">
 <shop>
   <name>Магазин дверей</name>
   <company>ИП Поветкин Илья Андреевич</company>
@@ -17,7 +17,7 @@
   <categoryId>1</categoryId>
   <picture>https://www.fabrika-dveri.ru/assets/img/alba/01-emal-2-alba-pg-emalit-belyy.jpg</picture>
   <name>Межкомнатная дверь Альба</name>
-  <description>Лаконичная модель в эмали или ламинированном покрытии «Белый шёлк». Доступна в глухом исполнении и со стеклом «Английская решётка».</description>
+  <description>Глухая дверь или дверь со стеклом. Эмаль или ламинированное покрытие «Белый шёлк».</description>
   <sales_notes>Доставка по Санкт-Петербургу и Ленинградской области</sales_notes>
   <param name="Цвет">Белый, Белый шёлк</param>
   <param name="Покрытие">Ламинированное покрытие, Эмаль</param>
@@ -46,7 +46,7 @@
   <param name="Цвет">Белый</param>
   <param name="Покрытие">Ламинированное покрытие</param>
 </offer>
-<offer id="volna" available="false">
+<offer id="volna" available="true">
   <url>https://www.fabrika-dveri.ru/doors/volna.html</url>
   <price>3965</price>
   <currencyId>RUB</currencyId>
@@ -154,7 +154,7 @@
   <param name="Цвет">Белый, Серый, Шампань</param>
   <param name="Покрытие">Эмаль</param>
 </offer>
-<offer id="mono" available="false">
+<offer id="mono" available="true">
   <url>https://www.fabrika-dveri.ru/doors/mono.html</url>
   <price>8337</price>
   <currencyId>RUB</currencyId>
@@ -298,7 +298,7 @@
   <param name="Цвет">Белый, Бетон</param>
   <param name="Покрытие">Ламинированное покрытие</param>
 </offer>
-<offer id="uno" available="false">
+<offer id="uno" available="true">
   <url>https://www.fabrika-dveri.ru/doors/uno.html</url>
   <price>9943</price>
   <currencyId>RUB</currencyId>

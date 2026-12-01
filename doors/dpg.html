@@ -27,7 +27,7 @@
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-name" href="../index.html">Магазин дверей</a>
+    <a class="site-name" href="../index.html">Магазин дверей <span>Санкт-Петербург</span></a>
     <nav class="site-nav" id="site-nav" aria-label="Основное меню">
       <div class="nav-links">
         <a href="../index.html">Каталог</a>
@@ -98,8 +98,8 @@
         <p class="model-short">Гладкое глухое полотно без филёнок и фрезеровки. Ламинированное покрытие в Белом цвете, поверхность текстурная.</p>
 <div class="model-colors">
   <h2>Отделки</h2>
-  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-photo="0" data-variants="0" data-pricef="3 152 ₽" aria-pressed="false" aria-label="Ламинированное покрытие, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button></div>
-  <p class="muted swatch-nophoto-note" hidden>Фото этой отделки уточняется — показано ближайшее по цвету.</p>
+  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-variants="0" data-pricef="3 152 ₽" aria-pressed="false" aria-label="Ламинированное покрытие, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button></div>
+  <p class="muted swatch-nophoto-note" hidden>Фото выбранной отделки пока нет. Показано фото модели в другой отделке.</p>
 </div>
 
 <div class="model-price">
@@ -121,12 +121,16 @@
               </div>
               <ul class="kit-rows">
                 <li class="kit-row"><span class="kit-row-name">1 шт · Полотно</span><span class="kit-row-math"></span><span class="kit-row-sum kit-pol-sum">3 152 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">3 шт · <span class="kit-kor-name">Коробка простая</span></span><span class="kit-row-math kit-kor-math">3 × 475 ₽</span><span class="kit-row-sum kit-kor-sum">1 425 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">5 шт · <span class="kit-nal-name">Наличник гладкий</span></span><span class="kit-row-math kit-nal-math">5 × 216 ₽</span><span class="kit-row-sum kit-nal-sum">1 080 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-kor-name">Коробка простая</span><span class="kit-row-math kit-kor-math">3 шт. × 475 ₽</span><span class="kit-row-sum kit-kor-sum">1 425 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-nal-name">Наличник гладкий</span><span class="kit-row-math kit-nal-math">5 шт. × 216 ₽</span><span class="kit-row-sum kit-nal-sum">1 080 ₽</span></li>
               </ul>
               <p class="kit-total"><span>Итого</span><strong class="kit-total-sum">5 657 ₽</strong></p>
               <p class="kit-formula">Комплект = полотно + коробка 3 шт + наличники 5 шт (обе стороны).</p>
               <button type="button" class="btn btn--primary btn--wide cart-add-kit">Комплект в корзину</button>
+              <div class="kit-individual">
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="korItem">Коробка · 1 шт.</button>
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="nalItem">Наличник · 1 шт.</button>
+              </div>
             </div>
           </div>
           <p class="price-dims">Размеры: 600–900 × 2000; укороченные 550/600 × 1900.</p>
@@ -135,7 +139,7 @@
           <div class="size-chips">
 <button type="button" class="size-chip" data-size="600" aria-pressed="false"><span class="size-dim">600 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="700" aria-pressed="false"><span class="size-dim">700 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
-<button type="button" class="size-chip" data-size="800" aria-pressed="true"><span class="size-dim">800 × 2000</span><span class="size-stock size-stock--out">под заказ</span></button>
+<button type="button" class="size-chip" data-size="800" aria-pressed="true"><span class="size-dim">800 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="900" aria-pressed="false"><span class="size-dim">900 × 2000</span><span class="size-stock size-stock--out">под заказ</span></button>
 <button type="button" class="size-chip" data-size="550u" aria-pressed="false"><span class="size-dim">550 × 1900</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="600u" aria-pressed="false"><span class="size-dim">600 × 1900</span><span class="size-stock size-stock--out">под заказ</span></button>
@@ -150,13 +154,17 @@
           </div>
           <p class="price-phone">Или по телефону: <a class="nowrap" href="tel:+79932689322">+7 993 268-93-22</a></p>
         </div>
+        <div class="model-help">
+          <a href="#furnitura">Погонаж к этой двери</a>
+          <details>
+            <summary>Как сделать замеры</summary>
+            <p>Измерьте ширину и высоту готового проёма в трёх местах и запишите наименьшие значения. Измерьте толщину стены в нескольких местах. Перед заказом передайте размеры менеджеру, чтобы он подобрал полотно, коробку и доборы.</p>
+            <a href="#zayavka">Заказать замер</a>
+          </details>
+        </div>
       </div>
     </div>
 
-<!-- Допродажа «С этим товаром покупают» сразу под галереей и блоком цены:
-     фурнитура за штуку и ссылка на погонаж (решение владельцев 14.08.2026 —
-     «как у Невы»). Стоит ВЫШЕ «Особенностей», иначе допродажа уезжает
-     от цены. Таблица цен полотна — ниже, в «Вариантах и ценах» -->
 <section class="model-variants needs" id="furnitura" aria-label="С этим товаром покупают">
   <h2>С этим товаром покупают</h2>
   <p class="price-sizes">Дверь ставят в сборе: к полотну нужны коробка и наличники, а на полотно — ручка, защёлка и петли. Всё продаётся поштучно — добавляйте в корзину, что нужно.</p>
@@ -202,39 +210,19 @@
   </div>
 </section>
 
-<section class="model-features" aria-label="Особенности">
-  <h2>Особенности</h2>
-  <ul><li>Гладкое полотно без филёнок и фрезеровки</li><li>Только глухое исполнение (ПГ)</li><li>Ламинированное покрытие, цвет Белый, текстурная поверхность</li><li>Скиновая конструкция</li><li>Размеры 600/700/800/900 × 2000 мм</li><li>Укороченные полотна 550×1900 и 600×1900 мм</li></ul>
-</section>
-
-<section class="model-variants" id="varianty" aria-label="Варианты и цены">
-  <h2>Варианты и цены</h2>
-  <p class="price-sizes muted">Наличие обновлено 27.10.2026.</p>
-  <div class="table-wrap">
-  <table class="price-table">
-    <thead><tr><th scope="col">Вариант</th><th scope="col">Цена за полотно</th></tr></thead>
-    <tbody>
-<tr><td>Полотно ДПГ, ПГ — Белый, текстурная поверхность<br><span class="muted">текстурная поверхность</span><br><span class="stock-line stock-line--in">В наличии: 550 укор., 600, 700</span></td><td class="price-cell">3 152 ₽</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="price-sizes muted">Погонаж к этой модели: простой погонаж — в цвет полотна.</p>
-  <p class="price-sizes muted">Цена указана за дверное полотно. Коробка, наличники и доборы подбираются отдельно (раздел «Погонаж»).</p>
-</section>
-
     <div class="model-details">
-      <section class="model-specs" aria-label="Характеристики">
-        <h2>Характеристики</h2>
+      <details class="model-specs">
+        <summary>Характеристики</summary>
         <table class="specs-table">
           <tbody>
 <tr><th scope="row">Конструкция</th><td>скиновая</td></tr>
 <tr><th scope="row">Покрытие</th><td>Ламинированное покрытие (декоративная бумага с защитным лаком)</td></tr>
 <tr><th scope="row">Варианты полотна</th><td>глухое (ПГ)</td></tr>
 <tr><th scope="row">Цвета</th><td>Белый</td></tr>
-<tr><th scope="row">Типовые размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
+<tr><th scope="row">Размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
           </tbody>
         </table>
-      </section>
+      </details>
       <section class="model-desc" aria-label="Описание">
         <h2>О модели</h2>
 <p>ДПГ — гладкое полотно без филёнок, фрезеровки и остекления. Выпускается только в глухом исполнении (ПГ). Ламинированное покрытие — в Белом цвете, поверхность текстурная. Конструкция скиновая. Размеры: 600, 700, 800 и 900 × 2000 мм, есть укороченные полотна 550×1900 и 600×1900 мм.</p>
@@ -246,7 +234,7 @@
       <div class="lead-inner">
         <div class="lead-copy">
           <h2>Рассчитать комплект — «ДПГ»</h2>
-          <p>Оставьте телефон или напишите в Telegram: посчитаем полотно, коробку и наличники и перезвоним.</p>
+          <p>Оставьте телефон или <a href="https://t.me/doors_fabrika">напишите в Telegram</a>.</p>
         </div>
 <div class="form-col">
 <form class="lead-form" method="post" action="#" id="model-form" data-model="ДПГ">
@@ -420,7 +408,7 @@
 </div>
 <script type="application/json" id="gallery-data">[{"src": "../assets/img/dpg/01-dpg-beloe.jpg", "alt": "Межкомнатная дверь ДПГ — белое гладкое глухое полотно, рендер модели", "w": 755, "h": 1600, "c": "белый"}, {"src": "../assets/img/dpg/02-dpg-beloe-1.jpg", "alt": "Белая глухая дверь ДПГ в светлом интерьере", "w": 1600, "h": 1600, "c": "белый"}, {"src": "../assets/img/dpg/03-dpg-beloe-2.jpg", "alt": "Межкомнатная дверь ДПГ в белом цвете — пример в жилой комнате", "w": 1600, "h": 1600, "c": "белый"}]</script>
 
-<script type="application/json" id="cart-data">{"slug": "dpg", "name": "ДПГ", "variants": [{"colors": ["белый"], "g": "pg", "gid": "pg", "price": 3152, "pricef": "3 152 ₽", "label": "ПГ, текстурная поверхность", "sizes": ["600", "700", "800", "900", "550u", "600u"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely"}, "cname": {"белый": "Белый"}, "stock": {"белый|pg": ["600", "700", "550u"]}}</script>
+<script type="application/json" id="cart-data">{"slug": "dpg", "name": "ДПГ", "variants": [{"colors": ["белый"], "g": "pg", "gid": "pg", "price": 3152, "pricef": "3 152 ₽", "label": "ПГ, текстурная поверхность", "sizes": ["600", "700", "800", "900", "550u", "600u"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely"}, "cname": {"белый": "Белый"}, "stock": {"белый|pg": ["600", "700", "800", "550u"]}}</script>
 <script type="application/json" id="kit-data">[{"colors": ["белый"], "g": "pg", "vi": 0, "pol": 3152, "polf": "3 152 ₽", "kor": 475, "korf": "475 ₽", "kortf": "1 425 ₽", "korn": "Коробка простая", "nal": 216, "nalf": "216 ₽", "naltf": "1 080 ₽", "naln": "Наличник гладкий", "total": 5657, "totalf": "5 657 ₽", "korItem": {"id": "p:korobka:prostoy:70x2060", "n": "Коробка", "v": "70×26×2060 мм · Простой", "p": 475}, "nalItem": {"id": "p:nalichnik:prostoy:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 мм · Простой", "p": 216}}]</script>
 
 </main>

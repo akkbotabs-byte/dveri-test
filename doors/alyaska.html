@@ -27,7 +27,7 @@
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-name" href="../index.html">Магазин дверей</a>
+    <a class="site-name" href="../index.html">Магазин дверей <span>Санкт-Петербург</span></a>
     <nav class="site-nav" id="site-nav" aria-label="Основное меню">
       <div class="nav-links">
         <a href="../index.html">Каталог</a>
@@ -103,11 +103,11 @@
         <p class="model-short">Аляска — глухая модель с ровным полотном без остекления. Эмаль в трёх цветах или ламинированное покрытие «Белый шёлк».</p>
 <div class="model-colors">
   <h2>Отделки</h2>
-  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-photo="0" data-variants="1" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button>
-<button type="button" class="swatch-chip" data-color="белый шёлк" data-cslug="bely-shelk" data-photo="0" data-variants="0" data-pricef="5 490 ₽" aria-pressed="false" aria-label="Ламинированное покрытие, Белый шёлк"><span class="swatch" style="background:#ECECEC" title="Белый шёлк" aria-hidden="true"></span>Белый шёлк</button>
-<button type="button" class="swatch-chip" data-color="серый" data-cslug="sery" data-photo="1" data-variants="1" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Серый"><span class="swatch" style="background:#C0C1C3" title="Серый" aria-hidden="true"></span>Серый</button>
-<button type="button" class="swatch-chip" data-color="шампань" data-cslug="shampan" data-photo="2" data-variants="1" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Шампань"><span class="swatch" style="background:#C9BFB4" title="Шампань" aria-hidden="true"></span>Шампань</button></div>
-  <p class="muted swatch-nophoto-note" hidden>Фото этой отделки уточняется — показано ближайшее по цвету.</p>
+  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-variants="1" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button>
+<button type="button" class="swatch-chip" data-color="белый шёлк" data-cslug="bely-shelk" data-gallery-color="белый" data-nophoto="1" data-variants="0" data-pricef="5 490 ₽" aria-pressed="false" aria-label="Ламинированное покрытие, Белый шёлк"><span class="swatch" style="background:#ECECEC" title="Белый шёлк" aria-hidden="true"></span>Белый шёлк</button>
+<button type="button" class="swatch-chip" data-color="серый" data-cslug="sery" data-variants="1" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Серый"><span class="swatch" style="background:#C0C1C3" title="Серый" aria-hidden="true"></span>Серый</button>
+<button type="button" class="swatch-chip" data-color="шампань" data-cslug="shampan" data-variants="1" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Шампань"><span class="swatch" style="background:#C9BFB4" title="Шампань" aria-hidden="true"></span>Шампань</button></div>
+  <p class="muted swatch-nophoto-note" hidden>Фото выбранной отделки пока нет. Показано фото модели в другой отделке.</p>
 </div>
 
 <div class="model-price">
@@ -129,12 +129,16 @@
               </div>
               <ul class="kit-rows">
                 <li class="kit-row"><span class="kit-row-name">1 шт · Полотно</span><span class="kit-row-math"></span><span class="kit-row-sum kit-pol-sum">5 490 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">3 шт · <span class="kit-kor-name">Коробка телескопическая</span></span><span class="kit-row-math kit-kor-math">3 × 579 ₽</span><span class="kit-row-sum kit-kor-sum">1 737 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">5 шт · <span class="kit-nal-name">Наличник телескоп гладкий</span></span><span class="kit-row-math kit-nal-math">5 × 259 ₽</span><span class="kit-row-sum kit-nal-sum">1 295 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-kor-name">Коробка телескопическая</span><span class="kit-row-math kit-kor-math">3 шт. × 579 ₽</span><span class="kit-row-sum kit-kor-sum">1 737 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-nal-name">Наличник телескоп гладкий</span><span class="kit-row-math kit-nal-math">5 шт. × 259 ₽</span><span class="kit-row-sum kit-nal-sum">1 295 ₽</span></li>
               </ul>
               <p class="kit-total"><span>Итого</span><strong class="kit-total-sum">8 522 ₽</strong></p>
               <p class="kit-formula">Комплект = полотно + коробка 3 шт + наличники 5 шт (обе стороны).</p>
               <button type="button" class="btn btn--primary btn--wide cart-add-kit">Комплект в корзину</button>
+              <div class="kit-individual">
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="korItem">Коробка · 1 шт.</button>
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="nalItem">Наличник · 1 шт.</button>
+              </div>
             </div>
           </div>
           <p class="price-dims">Размеры: 600–900 × 2000; укороченные 550/600 × 1900.</p>
@@ -144,9 +148,9 @@
 <button type="button" class="size-chip" data-size="600" aria-pressed="false"><span class="size-dim">600 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="700" aria-pressed="false"><span class="size-dim">700 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="800" aria-pressed="true"><span class="size-dim">800 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
-<button type="button" class="size-chip" data-size="900" aria-pressed="false"><span class="size-dim">900 × 2000</span><span class="size-stock size-stock--out">под заказ</span></button>
+<button type="button" class="size-chip" data-size="900" aria-pressed="false"><span class="size-dim">900 × 2000</span><span class="size-stock size-stock--in">есть</span></button>
 <button type="button" class="size-chip" data-size="550u" aria-pressed="false"><span class="size-dim">550 × 1900</span><span class="size-stock size-stock--out">под заказ</span></button>
-<button type="button" class="size-chip" data-size="600u" aria-pressed="false"><span class="size-dim">600 × 1900</span><span class="size-stock size-stock--out">под заказ</span></button>
+<button type="button" class="size-chip" data-size="600u" aria-pressed="false"><span class="size-dim">600 × 1900</span><span class="size-stock size-stock--in">есть</span></button>
           </div>
         </div>
           <p class="price-note">Цена указана за дверное полотно. Коробка, наличники и доборы подбираются отдельно (раздел «Погонаж»).</p>
@@ -158,13 +162,17 @@
           </div>
           <p class="price-phone">Или по телефону: <a class="nowrap" href="tel:+79932689322">+7 993 268-93-22</a></p>
         </div>
+        <div class="model-help">
+          <a href="#furnitura">Погонаж к этой двери</a>
+          <details>
+            <summary>Как сделать замеры</summary>
+            <p>Измерьте ширину и высоту готового проёма в трёх местах и запишите наименьшие значения. Измерьте толщину стены в нескольких местах. Перед заказом передайте размеры менеджеру, чтобы он подобрал полотно, коробку и доборы.</p>
+            <a href="#zayavka">Заказать замер</a>
+          </details>
+        </div>
       </div>
     </div>
 
-<!-- Допродажа «С этим товаром покупают» сразу под галереей и блоком цены:
-     фурнитура за штуку и ссылка на погонаж (решение владельцев 14.08.2026 —
-     «как у Невы»). Стоит ВЫШЕ «Особенностей», иначе допродажа уезжает
-     от цены. Таблица цен полотна — ниже, в «Вариантах и ценах» -->
 <section class="model-variants needs" id="furnitura" aria-label="С этим товаром покупают">
   <h2>С этим товаром покупают</h2>
   <p class="price-sizes">Дверь ставят в сборе: к полотну нужны коробка и наличники, а на полотно — ручка, защёлка и петли. Всё продаётся поштучно — добавляйте в корзину, что нужно.</p>
@@ -212,43 +220,19 @@
   </div>
 </section>
 
-<section class="model-features" aria-label="Особенности">
-  <h2>Особенности</h2>
-  <ul><li>Только глухое исполнение (ПГ), без остекления</li><li>Эмалевое покрытие: Белый, Серый, Шампань</li><li>Ламинированное покрытие «Белый шёлк»</li><li>Скиновая конструкция полотна</li><li>Размеры: 600/700/800/900 × 2000 мм, укороченные 550×1900 и 600×1900 мм</li><li>К варианту «Белый шёлк» — телескопический белый погонаж</li></ul>
-</section>
-
-<section class="model-variants" id="varianty" aria-label="Варианты и цены">
-  <h2>Варианты и цены</h2>
-  <p class="price-sizes muted">Наличие обновлено 27.10.2026.</p>
-  <div class="table-wrap">
-  <table class="price-table">
-    <thead><tr><th scope="col">Вариант</th><th scope="col">Цена за полотно</th></tr></thead>
-    <tbody>
-<tr class="facing-group" data-facing="laminat"><th colspan="2">Ламинированное покрытие — цвет Белый шёлк</th></tr>
-<tr data-facing="laminat"><td>Полотно Аляска, ПГ — Белый шёлк (телескопический белый погонаж)<br><span class="stock-line stock-line--in">В наличии: 700</span></td><td class="price-cell">5 490 ₽</td></tr>
-<tr class="facing-group" data-facing="emal"><th colspan="2">Эмаль — цвета Белый, Серый, Шампань</th></tr>
-<tr data-facing="emal"><td>Полотно Аляска, Эмаль, ПГ — Белый, Серый, Шампань<br><span class="stock-line stock-line--in">В наличии: 600, 700, 800</span></td><td class="price-cell">8 337 ₽</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="price-sizes muted" data-facing="laminat">Погонаж к этой модели: телескопический белый погонаж — к полотнам в ламинированном покрытии (Белый шёлк).</p>
-  <p class="price-sizes muted" data-facing="emal">Погонаж к этой модели: окрашенный телескопический погонаж — к полотнам в эмали.</p>
-  <p class="price-sizes muted">Цена указана за дверное полотно. Коробка, наличники и доборы подбираются отдельно (раздел «Погонаж»).</p>
-</section>
-
     <div class="model-details">
-      <section class="model-specs" aria-label="Характеристики">
-        <h2>Характеристики</h2>
+      <details class="model-specs">
+        <summary>Характеристики</summary>
         <table class="specs-table">
           <tbody>
 <tr><th scope="row">Конструкция</th><td>скиновая</td></tr>
 <tr><th scope="row">Покрытие</th><td>Эмаль (Белый, Серый, Шампань) или ламинированное покрытие «Белый шёлк» (декоративная бумага с защитным лаком)</td></tr>
 <tr><th scope="row">Варианты полотна</th><td>глухое (ПГ)</td></tr>
 <tr><th scope="row">Цвета</th><td>Белый, Белый шёлк, Серый, Шампань</td></tr>
-<tr><th scope="row">Типовые размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
+<tr><th scope="row">Размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
           </tbody>
         </table>
-      </section>
+      </details>
       <section class="model-desc" aria-label="Описание">
         <h2>О модели</h2>
 <p>Аляска — лаконичная глухая модель с ровным полотном. Выпускается только в глухом исполнении (ПГ), без остекления. Эмалевое покрытие — в Белом, Сером цвете и цвете Шампань. Также возможно исполнение в ламинированном покрытии «Белый шёлк» — к нему идёт телескопический белый погонаж.</p>
@@ -260,7 +244,7 @@
       <div class="lead-inner">
         <div class="lead-copy">
           <h2>Рассчитать комплект — «Аляска»</h2>
-          <p>Оставьте телефон или напишите в Telegram: посчитаем полотно, коробку и наличники и перезвоним.</p>
+          <p>Оставьте телефон или <a href="https://t.me/doors_fabrika">напишите в Telegram</a>.</p>
         </div>
 <div class="form-col">
 <form class="lead-form" method="post" action="#" id="model-form" data-model="Аляска">
@@ -434,7 +418,7 @@
 </div>
 <script type="application/json" id="gallery-data">[{"src": "../assets/img/alyaska/01-alyaska-pg-belyy.jpg", "alt": "Межкомнатная дверь Аляска, глухое полотно, Белый цвет", "w": 760, "h": 1600, "c": "белый"}, {"src": "../assets/img/alyaska/02-alyaska-pg-seryy.jpg", "alt": "Межкомнатная дверь Аляска, глухое полотно, Серый цвет", "w": 760, "h": 1600, "c": "серый"}, {"src": "../assets/img/alyaska/03-alyaska-pg-shampan.jpg", "alt": "Межкомнатная дверь Аляска, глухое полотно, цвет Шампань", "w": 760, "h": 1600, "c": "шампань"}, {"src": "../assets/img/alyaska/04-alyaska-pg-belyy-interer.jpg", "alt": "Белая глухая дверь Аляска в интерьере", "w": 1600, "h": 1066, "c": "белый"}, {"src": "../assets/img/alyaska/05-alyaska-pg-seraya-interer.jpg", "alt": "Серая глухая дверь Аляска в интерьере", "w": 1600, "h": 1066, "c": "серый"}, {"src": "../assets/img/alyaska/06-alyaska-pg-seraya-interer2.jpg", "alt": "Серая дверь Аляска в интерьере, другой ракурс", "w": 1376, "h": 768, "c": "серый"}, {"src": "../assets/img/alyaska/07-alyaska-pg-shampan-interer.jpg", "alt": "Дверь Аляска в оттенке Шампань в интерьере", "w": 1600, "h": 1066, "c": "шампань"}, {"src": "../assets/img/alyaska/08-alyaska-pg-shampan-interer2.jpg", "alt": "Дверь Аляска в оттенке Шампань в интерьере, другой ракурс", "w": 1600, "h": 1066, "c": "шампань"}]</script>
 
-<script type="application/json" id="cart-data">{"slug": "alyaska", "name": "Аляска", "variants": [{"colors": ["белый шёлк"], "g": "pg", "gid": "pg", "price": 5490, "pricef": "5 490 ₽", "label": "ламинированное покрытие, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "gid": "pg", "price": 8337, "pricef": "8 337 ₽", "label": "эмаль, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely", "белый шёлк": "bely-shelk", "серый": "sery", "шампань": "shampan"}, "cname": {"белый": "Белый", "белый шёлк": "Белый шёлк", "серый": "Серый", "шампань": "Шампань"}, "stock": {"белый шёлк|pg": ["700"], "белый|pg": ["600", "800"], "серый|pg": ["600", "700", "800"], "шампань|pg": ["800"]}}</script>
+<script type="application/json" id="cart-data">{"slug": "alyaska", "name": "Аляска", "variants": [{"colors": ["белый шёлк"], "g": "pg", "gid": "pg", "price": 5490, "pricef": "5 490 ₽", "label": "ламинированное покрытие, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "gid": "pg", "price": 8337, "pricef": "8 337 ₽", "label": "эмаль, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely", "белый шёлк": "bely-shelk", "серый": "sery", "шампань": "shampan"}, "cname": {"белый": "Белый", "белый шёлк": "Белый шёлк", "серый": "Серый", "шампань": "Шампань"}, "stock": {"белый шёлк|pg": ["600", "700"], "белый|pg": ["600", "800", "900", "600u"], "серый|pg": ["600", "700", "800"], "шампань|pg": ["800"]}}</script>
 <script type="application/json" id="kit-data">[{"colors": ["белый шёлк"], "g": "pg", "vi": 0, "pol": 5490, "polf": "5 490 ₽", "kor": 579, "korf": "579 ₽", "kortf": "1 737 ₽", "korn": "Коробка телескопическая", "nal": 259, "nalf": "259 ₽", "naltf": "1 295 ₽", "naln": "Наличник телескоп гладкий", "total": 8522, "totalf": "8 522 ₽", "korItem": {"id": "p:korobka:teleskop:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический", "p": 579}, "nalItem": {"id": "p:nalichnik:teleskop:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический", "p": 259}}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "vi": 1, "pol": 8337, "polf": "8 337 ₽", "kor": 1130, "korf": "1 130 ₽", "kortf": "3 390 ₽", "korn": "Коробка телескоп, эмаль", "nal": 725, "nalf": "725 ₽", "naltf": "3 625 ₽", "naln": "Наличник телескоп, эмаль", "total": 15352, "totalf": "15 352 ₽", "korItem": {"id": "p:korobka:emal:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический эмаль (окраш.)", "p": 1130}, "nalItem": {"id": "p:nalichnik:emal:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический эмаль (окраш.)", "p": 725}}]</script>
 
 </main>

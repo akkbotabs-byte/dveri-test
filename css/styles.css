@@ -102,6 +102,7 @@ h3 { font-size: var(--fs-h3); font-weight: var(--fw-semibold); line-height: 1.3;
   margin-right: auto; white-space: nowrap;
 }
 .site-name:hover { text-decoration: none; }
+.site-name span { display: block; font-size: var(--fs-caption); font-weight: var(--fw-regular); }
 .site-nav { display: flex; align-items: center; gap: var(--space-6); }
 .nav-links { display: flex; align-items: center; gap: var(--space-4); }
 .nav-links a {
@@ -281,7 +282,15 @@ h3 { font-size: var(--fs-h3); font-weight: var(--fw-semibold); line-height: 1.3;
   .no-js .filters-open, .no-js .filters-close, .no-js .filters-apply { display: none; }
 }
 @media (min-width: 1024px) {
-  .filters { position: sticky; top: calc(var(--header-height) + var(--space-4)); }
+  .filters {
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-4));
+    max-height: calc(100vh - var(--header-height) - 2 * var(--space-4));
+    max-height: calc(100dvh - var(--header-height) - 2 * var(--space-4));
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    padding: 3px var(--space-2) 3px 3px;
+  }
   .filters-head, .filters-close, .filters-apply, .filters-open, .filters-backdrop { display: none; }
 }
 
@@ -455,6 +464,7 @@ h3 { font-size: var(--fs-h3); font-weight: var(--fw-semibold); line-height: 1.3;
 /* ---------- О нас ---------- */
 .about p { color: var(--color-ink-soft); }
 .about p + p { margin-top: var(--space-4); }
+.about p, .faq-list { max-width: 46rem; }
 
 /* ---------- Блок заявки и форма ---------- */
 .lead { padding-block: var(--section-gap); margin-block: var(--section-gap); }
@@ -512,8 +522,13 @@ h3 { font-size: var(--fs-h3); font-weight: var(--fw-semibold); line-height: 1.3;
   .model-layout { grid-template-columns: 1.05fr .95fr; gap: var(--space-16); align-items: start; }
 }
 .model-info h1 { margin-bottom: var(--space-4); }
-.gallery-zoom { display: block; width: 100%; aspect-ratio: var(--ratio-card); background: var(--color-bg); cursor: zoom-in; border: 1px solid var(--color-line); border-radius: var(--radius-m); overflow: hidden; }
-.gallery-zoom img { width: 100%; height: 100%; object-fit: contain; }
+.gallery-zoom { display: block; width: 100%; aspect-ratio: var(--ratio-card); background: var(--color-bg); cursor: zoom-in; overflow: hidden; }
+.model-help { display: grid; gap: var(--space-2); margin-top: var(--space-4); font-size: var(--fs-small); }
+.model-help summary, .model-specs summary { cursor: pointer; font-weight: var(--fw-semibold); }
+.model-help details p { margin-block: var(--space-2); }
+.model-specs[open] summary { margin-bottom: var(--space-3); }
+.kit-individual { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+.gallery-zoom img { width: 100%; height: 100%; object-fit: contain; object-position: center top; }
 .gallery-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: var(--space-2); margin-top: var(--space-3); }
 .gallery-thumb {
   aspect-ratio: 3 / 4; background: var(--color-bg);

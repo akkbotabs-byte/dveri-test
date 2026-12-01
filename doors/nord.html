@@ -27,7 +27,7 @@
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-name" href="../index.html">Магазин дверей</a>
+    <a class="site-name" href="../index.html">Магазин дверей <span>Санкт-Петербург</span></a>
     <nav class="site-nav" id="site-nav" aria-label="Основное меню">
       <div class="nav-links">
         <a href="../index.html">Каталог</a>
@@ -104,17 +104,17 @@
         <p class="model-short">Лаконичная модель в ламинированном покрытии «Белый шёлк» или эмали. Выпускается глухой и остеклённой, в эмали — со стеклом «Английская решётка».</p>
 <div class="model-colors">
   <h2>Отделки</h2>
-  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый шёлк" data-cslug="bely-shelk" data-photo="0" data-variants="0 1" data-pricef="5 490 ₽" aria-pressed="false" aria-label="Ламинированное покрытие, Белый шёлк"><span class="swatch" style="background:#ECECEC" title="Белый шёлк" aria-hidden="true"></span>Белый шёлк</button>
-<button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-photo="0" data-variants="2 3" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button>
+  <div class="swatches"><button type="button" class="swatch-chip" data-color="белый шёлк" data-cslug="bely-shelk" data-variants="0 1" data-pricef="5 490 ₽" aria-pressed="false" aria-label="Ламинированное покрытие, Белый шёлк"><span class="swatch" style="background:#ECECEC" title="Белый шёлк" aria-hidden="true"></span>Белый шёлк</button>
+<button type="button" class="swatch-chip" data-color="белый" data-cslug="bely" data-gallery-color="белый шёлк" data-nophoto="1" data-variants="2 3" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Белый"><span class="swatch" style="background:#E7E7E7" title="Белый" aria-hidden="true"></span>Белый</button>
 <button type="button" class="swatch-chip" data-color="серый" data-cslug="sery" data-nophoto="1" data-variants="2" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Серый"><span class="swatch" style="background:#C0C1C3" title="Серый" aria-hidden="true"></span>Серый</button>
 <button type="button" class="swatch-chip" data-color="шампань" data-cslug="shampan" data-nophoto="1" data-variants="2" data-pricef="8 337 ₽" aria-pressed="false" aria-label="Эмаль, Шампань"><span class="swatch" style="background:#C9BFB4" title="Шампань" aria-hidden="true"></span>Шампань</button></div>
-  <p class="muted swatch-nophoto-note" hidden>Фото этой отделки уточняется — показано ближайшее по цвету.</p>
+  <p class="muted swatch-nophoto-note" hidden>Фото выбранной отделки пока нет. Показано фото модели в другой отделке.</p>
 </div>
 <div class="model-colors model-glass">
   <h2>Стекло</h2>
   <div class="swatches">
 <button type="button" class="swatch-chip glass-chip" data-glass="pg" aria-pressed="false">Глухое (ПГ)</button>
-<button type="button" class="swatch-chip glass-chip" data-glass="reshetka" aria-pressed="false">Английская решётка</button>
+<button type="button" class="swatch-chip glass-chip" data-glass="reshetka" aria-pressed="false">Со стеклом (ПО)</button>
   </div>
   <p class="muted swatch-nophoto-note glass-nophoto-note" hidden>Фото варианта с этим остеклением уточняется — показано ближайшее.</p>
 </div>
@@ -137,12 +137,16 @@
               </div>
               <ul class="kit-rows">
                 <li class="kit-row"><span class="kit-row-name">1 шт · Полотно</span><span class="kit-row-math"></span><span class="kit-row-sum kit-pol-sum">5 490 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">3 шт · <span class="kit-kor-name">Коробка телескопическая</span></span><span class="kit-row-math kit-kor-math">3 × 579 ₽</span><span class="kit-row-sum kit-kor-sum">1 737 ₽</span></li>
-                <li class="kit-row"><span class="kit-row-name">5 шт · <span class="kit-nal-name">Наличник телескоп гладкий</span></span><span class="kit-row-math kit-nal-math">5 × 259 ₽</span><span class="kit-row-sum kit-nal-sum">1 295 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-kor-name">Коробка телескопическая</span><span class="kit-row-math kit-kor-math">3 шт. × 579 ₽</span><span class="kit-row-sum kit-kor-sum">1 737 ₽</span></li>
+                <li class="kit-row"><span class="kit-row-name kit-nal-name">Наличник телескоп гладкий</span><span class="kit-row-math kit-nal-math">5 шт. × 259 ₽</span><span class="kit-row-sum kit-nal-sum">1 295 ₽</span></li>
               </ul>
               <p class="kit-total"><span>Итого</span><strong class="kit-total-sum">8 522 ₽</strong></p>
               <p class="kit-formula">Комплект = полотно + коробка 3 шт + наличники 5 шт (обе стороны).</p>
               <button type="button" class="btn btn--primary btn--wide cart-add-kit">Комплект в корзину</button>
+              <div class="kit-individual">
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="korItem">Коробка · 1 шт.</button>
+                <button type="button" class="btn btn--secondary btn--card" data-kit-item="nalItem">Наличник · 1 шт.</button>
+              </div>
             </div>
           </div>
           <p class="price-dims">Размеры: 600–900 × 2000; укороченные 550/600 × 1900 (ПГ).</p>
@@ -166,13 +170,17 @@
           </div>
           <p class="price-phone">Или по телефону: <a class="nowrap" href="tel:+79932689322">+7 993 268-93-22</a></p>
         </div>
+        <div class="model-help">
+          <a href="#furnitura">Погонаж к этой двери</a>
+          <details>
+            <summary>Как сделать замеры</summary>
+            <p>Измерьте ширину и высоту готового проёма в трёх местах и запишите наименьшие значения. Измерьте толщину стены в нескольких местах. Перед заказом передайте размеры менеджеру, чтобы он подобрал полотно, коробку и доборы.</p>
+            <a href="#zayavka">Заказать замер</a>
+          </details>
+        </div>
       </div>
     </div>
 
-<!-- Допродажа «С этим товаром покупают» сразу под галереей и блоком цены:
-     фурнитура за штуку и ссылка на погонаж (решение владельцев 14.08.2026 —
-     «как у Невы»). Стоит ВЫШЕ «Особенностей», иначе допродажа уезжает
-     от цены. Таблица цен полотна — ниже, в «Вариантах и ценах» -->
 <section class="model-variants needs" id="furnitura" aria-label="С этим товаром покупают">
   <h2>С этим товаром покупают</h2>
   <p class="price-sizes">Дверь ставят в сборе: к полотну нужны коробка и наличники, а на полотно — ручка, защёлка и петли. Всё продаётся поштучно — добавляйте в корзину, что нужно.</p>
@@ -219,45 +227,19 @@
   </div>
 </section>
 
-<section class="model-features" aria-label="Особенности">
-  <h2>Особенности</h2>
-  <ul><li>Глухое (ПГ) и остеклённое (ПО) исполнение</li><li>Ламинированное покрытие «Белый шёлк»</li><li>Эмаль: Белый, Серый, Шампань; вариант со стеклом «Английская решётка» — в Белом</li><li>Скиновая конструкция полотна</li><li>Телескопический белый погонаж для полотен «Белый шёлк»</li><li>Размеры 600/700/800/900 × 2000 мм; укороченные 550×1900 и 600×1900 — только для глухих полотен</li></ul>
-</section>
-
-<section class="model-variants" id="varianty" aria-label="Варианты и цены">
-  <h2>Варианты и цены</h2>
-  <p class="price-sizes muted">Наличие обновлено 27.10.2026.</p>
-  <div class="table-wrap">
-  <table class="price-table">
-    <thead><tr><th scope="col">Вариант</th><th scope="col">Цена за полотно</th></tr></thead>
-    <tbody>
-<tr class="facing-group" data-facing="laminat"><th colspan="2">Ламинированное покрытие — цвет Белый шёлк</th></tr>
-<tr data-facing="laminat"><td>Полотно Норд, ПГ — Белый шёлк (телескопический белый погонаж)<br><span class="stock-line stock-line--in">В наличии: 600, 700, 800, 900</span></td><td class="price-cell">5 490 ₽</td></tr>
-<tr data-facing="laminat"><td>Полотно Норд, ПО — Белый шёлк (телескопический белый погонаж)<br><span class="stock-line stock-line--in">В наличии: 600, 800</span></td><td class="price-cell">7 707 ₽</td></tr>
-<tr class="facing-group" data-facing="emal"><th colspan="2">Эмаль — цвета Белый, Серый, Шампань</th></tr>
-<tr data-facing="emal"><td>Полотно Норд, Эмаль, ПГ — Белый, Серый, Шампань<br><span class="stock-line stock-line--in">В наличии: 600, 700, 800</span></td><td class="price-cell">8 337 ₽</td></tr>
-<tr data-facing="emal"><td>Полотно Норд, Эмаль, ПО «английская решётка» — Белый<br><span class="stock-line stock-line--out">Под заказ</span></td><td class="price-cell">11 387 ₽</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p class="price-sizes muted" data-facing="laminat">Погонаж к этой модели: телескопический белый погонаж — к полотнам в ламинированном покрытии (Белый шёлк).</p>
-  <p class="price-sizes muted" data-facing="emal">Погонаж к этой модели: окрашенный телескопический погонаж — к полотнам в эмали.</p>
-  <p class="price-sizes muted">Цена указана за дверное полотно. Коробка, наличники и доборы подбираются отдельно (раздел «Погонаж»).</p>
-</section>
-
     <div class="model-details">
-      <section class="model-specs" aria-label="Характеристики">
-        <h2>Характеристики</h2>
+      <details class="model-specs">
+        <summary>Характеристики</summary>
         <table class="specs-table">
           <tbody>
 <tr><th scope="row">Конструкция</th><td>скиновая</td></tr>
 <tr><th scope="row">Покрытие</th><td>Ламинированное покрытие «Белый шёлк» (декоративная бумага с защитным лаком) или эмаль (Белый, Серый, Шампань)</td></tr>
 <tr><th scope="row">Варианты полотна</th><td>глухое (ПГ) / остеклённое (ПО)</td></tr>
 <tr><th scope="row">Цвета</th><td>Белый шёлк, Белый, Серый, Шампань</td></tr>
-<tr><th scope="row">Типовые размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
+<tr><th scope="row">Размеры</th><td>600–900 × 2000 мм (уточняется при замере)</td></tr>
           </tbody>
         </table>
-      </section>
+      </details>
       <section class="model-desc" aria-label="Описание">
         <h2>О модели</h2>
 <p>Норд — лаконичная модель скиновой конструкции для современного интерьера. Доступна в глухом и остеклённом исполнении. Ламинированное покрытие «Белый шёлк» — глухое и остеклённое полотно с телескопическим белым погонажем. Эмалевое покрытие — глухое полотно в Белом, Сером цвете и цвете Шампань; в Белой эмали также выпускается вариант со стеклом «Английская решётка».</p>
@@ -269,7 +251,7 @@
       <div class="lead-inner">
         <div class="lead-copy">
           <h2>Рассчитать комплект — «Норд»</h2>
-          <p>Оставьте телефон или напишите в Telegram: посчитаем полотно, коробку и наличники и перезвоним.</p>
+          <p>Оставьте телефон или <a href="https://t.me/doors_fabrika">напишите в Telegram</a>.</p>
         </div>
 <div class="form-col">
 <form class="lead-form" method="post" action="#" id="model-form" data-model="Норд">
@@ -443,7 +425,7 @@
 </div>
 <script type="application/json" id="gallery-data">[{"src": "../assets/img/nord/01-nord-belyy-shelk-pg-upd.jpg", "alt": "Межкомнатная дверь Норд, глухое полотно (ПГ), отделка Белый шёлк — рендер", "w": 757, "h": 1600, "c": "белый шёлк", "g": "pg"}, {"src": "../assets/img/nord/02-nord-belyy-shelk-po-upd.jpg", "alt": "Межкомнатная дверь Норд, остеклённое полотно (ПО), отделка Белый шёлк — рендер", "w": 757, "h": 1600, "c": "белый шёлк", "g": "reshetka"}, {"src": "../assets/img/nord/03-nord-pg-belyy-shelk-profilnyy-nalichnik.jpg", "alt": "Дверь Норд ПГ в отделке Белый шёлк с профильным наличником — рендер", "w": 760, "h": 1600, "c": "белый шёлк", "g": "pg"}, {"src": "../assets/img/nord/04-nord-belyy-shelk-1.jpg", "alt": "Дверь Норд в отделке Белый шёлк в интерьере, фото 1", "w": 1600, "h": 1600, "c": "белый шёлк"}, {"src": "../assets/img/nord/05-nord-belyy-shelk-2.jpg", "alt": "Дверь Норд в отделке Белый шёлк в интерьере, фото 2", "w": 1600, "h": 1600, "c": "белый шёлк"}, {"src": "../assets/img/nord/06-nord-belyy-shelk-3.jpg", "alt": "Дверь Норд в отделке Белый шёлк в интерьере, фото 3", "w": 1600, "h": 1600, "c": "белый шёлк"}, {"src": "../assets/img/nord/07-nord-belyy-shelk-4.jpg", "alt": "Дверь Норд в отделке Белый шёлк в интерьере, фото 4", "w": 1600, "h": 1600, "c": "белый шёлк"}, {"src": "../assets/img/nord/08-nord-belyy-shelk-5.jpg", "alt": "Дверь Норд в отделке Белый шёлк в интерьере, фото 5", "w": 1600, "h": 1600, "c": "белый шёлк"}, {"src": "../assets/img/nord/09-nord-belyy-shelk-6.jpg", "alt": "Дверь Норд в отделке Белый шёлк в интерьере, фото 6", "w": 1600, "h": 1600, "c": "белый шёлк"}]</script>
 <script type="application/json" id="variants-data">{"variants": [{"colors": ["белый шёлк"], "g": "pg", "price": 5490, "pricef": "5 490 ₽"}, {"colors": ["белый шёлк"], "g": "reshetka", "price": 7707, "pricef": "7 707 ₽"}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "price": 8337, "pricef": "8 337 ₽"}, {"colors": ["белый"], "g": "reshetka", "price": 11387, "pricef": "11 387 ₽"}]}</script>
-<script type="application/json" id="cart-data">{"slug": "nord", "name": "Норд", "variants": [{"colors": ["белый шёлк"], "g": "pg", "gid": "pg", "price": 5490, "pricef": "5 490 ₽", "label": "ламинированное покрытие, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}, {"colors": ["белый шёлк"], "g": "reshetka", "gid": "reshetka", "price": 7707, "pricef": "7 707 ₽", "label": "ламинированное покрытие, ПО", "sizes": ["600", "700", "800", "900"]}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "gid": "pg", "price": 8337, "pricef": "8 337 ₽", "label": "эмаль, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}, {"colors": ["белый"], "g": "reshetka", "gid": "reshetka", "price": 11387, "pricef": "11 387 ₽", "label": "эмаль, ПО, стекло английская решётка", "sizes": ["600", "700", "800", "900"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely", "белый шёлк": "bely-shelk", "серый": "sery", "шампань": "shampan"}, "cname": {"белый": "Белый", "белый шёлк": "Белый шёлк", "серый": "Серый", "шампань": "Шампань"}, "stock": {"белый шёлк|pg": ["600", "700", "800", "900"], "белый шёлк|reshetka": ["600", "800"], "белый|pg": ["600", "700", "800"], "серый|pg": ["600", "700", "800"], "шампань|pg": ["600", "700", "800"], "белый|reshetka": []}}</script>
+<script type="application/json" id="cart-data">{"slug": "nord", "name": "Норд", "variants": [{"colors": ["белый шёлк"], "g": "pg", "gid": "pg", "price": 5490, "pricef": "5 490 ₽", "label": "ламинированное покрытие, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}, {"colors": ["белый шёлк"], "g": "reshetka", "gid": "reshetka", "price": 7707, "pricef": "7 707 ₽", "label": "ламинированное покрытие, ПО", "sizes": ["600", "700", "800", "900"]}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "gid": "pg", "price": 8337, "pricef": "8 337 ₽", "label": "эмаль, ПГ", "sizes": ["600", "700", "800", "900", "550u", "600u"]}, {"colors": ["белый"], "g": "reshetka", "gid": "reshetka", "price": 11387, "pricef": "11 387 ₽", "label": "эмаль, ПО", "sizes": ["600", "700", "800", "900"]}], "sizes": {"600": "600 × 2000", "700": "700 × 2000", "800": "800 × 2000", "900": "900 × 2000", "550u": "550 × 1900", "600u": "600 × 1900"}, "cslug": {"белый": "bely", "белый шёлк": "bely-shelk", "серый": "sery", "шампань": "shampan"}, "cname": {"белый": "Белый", "белый шёлк": "Белый шёлк", "серый": "Серый", "шампань": "Шампань"}, "stock": {"белый шёлк|pg": ["600", "700", "800"], "белый шёлк|reshetka": ["600", "800"], "белый|pg": ["600", "700", "800", "900"], "серый|pg": ["600", "700"], "шампань|pg": ["600", "700", "800"], "белый|reshetka": ["800"]}}</script>
 <script type="application/json" id="kit-data">[{"colors": ["белый шёлк"], "g": "pg", "vi": 0, "pol": 5490, "polf": "5 490 ₽", "kor": 579, "korf": "579 ₽", "kortf": "1 737 ₽", "korn": "Коробка телескопическая", "nal": 259, "nalf": "259 ₽", "naltf": "1 295 ₽", "naln": "Наличник телескоп гладкий", "total": 8522, "totalf": "8 522 ₽", "korItem": {"id": "p:korobka:teleskop:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический", "p": 579}, "nalItem": {"id": "p:nalichnik:teleskop:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический", "p": 259}}, {"colors": ["белый шёлк"], "g": "reshetka", "vi": 1, "pol": 7707, "polf": "7 707 ₽", "kor": 579, "korf": "579 ₽", "kortf": "1 737 ₽", "korn": "Коробка телескопическая", "nal": 259, "nalf": "259 ₽", "naltf": "1 295 ₽", "naln": "Наличник телескоп гладкий", "total": 10739, "totalf": "10 739 ₽", "korItem": {"id": "p:korobka:teleskop:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический", "p": 579}, "nalItem": {"id": "p:nalichnik:teleskop:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический", "p": 259}}, {"colors": ["белый", "серый", "шампань"], "g": "pg", "vi": 2, "pol": 8337, "polf": "8 337 ₽", "kor": 1130, "korf": "1 130 ₽", "kortf": "3 390 ₽", "korn": "Коробка телескоп, эмаль", "nal": 725, "nalf": "725 ₽", "naltf": "3 625 ₽", "naln": "Наличник телескоп, эмаль", "total": 15352, "totalf": "15 352 ₽", "korItem": {"id": "p:korobka:emal:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический эмаль (окраш.)", "p": 1130}, "nalItem": {"id": "p:nalichnik:emal:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический эмаль (окраш.)", "p": 725}}, {"colors": ["белый"], "g": "reshetka", "vi": 3, "pol": 11387, "polf": "11 387 ₽", "kor": 1130, "korf": "1 130 ₽", "kortf": "3 390 ₽", "korn": "Коробка телескоп, эмаль", "nal": 725, "nalf": "725 ₽", "naltf": "3 625 ₽", "naln": "Наличник телескоп, эмаль", "total": 18402, "totalf": "18 402 ₽", "korItem": {"id": "p:korobka:emal:70x2060", "n": "Коробка", "v": "70×32×2060 мм · Телескопический эмаль (окраш.)", "p": 1130}, "nalItem": {"id": "p:nalichnik:emal:70x2140", "n": "Наличник гладкий", "v": "70×8×2140 (22×3) мм · Телескопический эмаль (окраш.)", "p": 725}}]</script>
 
 </main>
