@@ -53,6 +53,16 @@
        бы лишнее окно (без состава корзины) и прятал форму. */
     if (form.id === 'cart-form') { return; }
     form.setAttribute('novalidate', 'novalidate');
+    var btn = form.querySelector('[type="submit"]');
+    var success = form.parentElement.querySelector('.form-success');
+    var revise = success && success.querySelector('.form-revise');
+    if (revise) {
+      revise.addEventListener('click', function () {
+        success.hidden = true;
+        form.hidden = false;
+        if (btn) { btn.disabled = false; btn.focus(); }
+      });
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = form.querySelector('[name="name"]');
@@ -100,11 +110,13 @@
       window.open(TG_LINK + '?text=' + encodeURIComponent(lines.join('\n')),
         '_blank', 'noopener');
 
-      var btn = form.querySelector('[type="submit"]');
-      if (btn) { btn.disabled = true; }
-      var success = form.parentElement.querySelector('.form-success');
-      form.hidden = true;
-      if (success) { success.hidden = false; success.setAttribute('tabindex', '-1'); success.focus(); }
+      if (success) {
+        if (btn) { btn.disabled = true; }
+        form.hidden = true;
+        success.hidden = false;
+        success.setAttribute('tabindex', '-1');
+        success.focus();
+      }
     });
   });
 })();

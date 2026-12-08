@@ -27,14 +27,14 @@
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-name" href="index.html">Магазин дверей <span>Санкт-Петербург</span></a>
+    <a class="site-name" href="./">Магазин дверей <span>Санкт-Петербург</span></a>
     <nav class="site-nav" id="site-nav" aria-label="Основное меню">
       <div class="nav-links">
-        <a href="index.html" aria-current="page">Каталог</a>
+        <a href="./" aria-current="page">Каталог</a>
         <a href="pogonazh.html">Погонаж</a>
         <a href="furnitura.html">Фурнитура</a>
         <a href="primerochnaya.html">Примерочная</a>
-        <a href="index.html#about">О нас</a>
+        <a href="./#about">О нас</a>
         <a href="contacts.html">Контакты</a>
       </div>
       <div class="nav-extra">
@@ -62,6 +62,11 @@
   <div class="container">
     <h1>Межкомнатные двери в Санкт-Петербурге</h1>
     <p class="catalog-intro">Двери от производителя от 3 152 ₽. Доставка по Санкт-Петербургу и Ленинградской области.</p>
+    <div class="catalog-actions">
+      <a class="btn btn--primary" href="#zayavka">Рассчитать комплект</a>
+      <a class="btn btn--secondary" href="tel:+79932689322">Позвонить</a>
+    </div>
+    <p class="catalog-estimate-note">Цена в каталоге — за полотно. Подберём коробку, наличники и фурнитуру под ваш проём и посчитаем их отдельно.</p>
 
     <!-- Быстрый выбор покрытия (идея владельцев 14.08.2026, по образцу
          mk-doors.ru): чипы дублируют фасет «Отделка» — синхронизация
@@ -622,7 +627,7 @@
   <div class="container lead-inner">
     <div class="lead-copy">
       <h2>Оставить заявку</h2>
-      <p>Заявка уходит нам в Telegram: после отправки откроется чат с готовым текстом — останется нажать «Отправить». Ответим, посчитаем комплект и договоримся о замере.</p>
+      <p>Заполните форму — откроется Telegram с готовым сообщением. Нажмите «Отправить» в чате, чтобы мы получили заявку и рассчитали комплект.</p>
       <p class="lead-phone">Телефон: <a class="nowrap" href="tel:+79932689322">+7&nbsp;993&nbsp;268-93-22</a><br>Telegram: <a href="https://t.me/doors_fabrika" target="_blank" rel="noopener">@doors_fabrika</a> или <a href="https://max.ru/u/f9LHodD0cOIV6XUsX1wgZHYrLoaYKWFgytWInHzjyC1SEWiCjQ1jN140CJs" target="_blank" rel="noopener">MAX</a></p>
       <p class="lead-address muted">г.&nbsp;Павловск, Павловское шоссе, д.&nbsp;5с2 · Пн–Сб 10:00–19:00, Вс 11:00–18:00.<br>Работаем по Санкт-Петербургу и Ленинградской области.</p>
     </div>
@@ -645,14 +650,15 @@
   </div>
   <label class="consent">
     <input type="checkbox" name="consent" required aria-required="true" aria-describedby="lead-consent-error">
-    <span>Нажимая «Отправить в Telegram», вы даёте согласие на обработку персональных данных в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». <a href="privacy.html">Политика обработки персональных данных</a>.<span class="field-error" id="lead-consent-error" role="alert"></span></span>
+    <span>Нажимая «Открыть Telegram с заявкой», вы даёте согласие на обработку персональных данных в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». <a href="privacy.html">Политика обработки персональных данных</a>.<span class="field-error" id="lead-consent-error" role="alert"></span></span>
   </label>
-  <button class="btn btn--primary btn--wide" type="submit">Отправить в Telegram</button>
+  <button class="btn btn--primary btn--wide" type="submit">Открыть Telegram с заявкой</button>
   <p class="form-alt">Или свяжитесь напрямую: <a class="btn btn--secondary" href="https://t.me/doors_fabrika" target="_blank" rel="noopener">Написать в Telegram</a> <a class="form-alt-phone nowrap" href="tel:+79932689322">+7 993 268-93-22</a></p>
 </form>
 <div class="form-success" hidden>
-  <h3>Заявка сформирована</h3>
-  <p>Мы открыли Telegram с текстом вашей заявки — проверьте его и нажмите «Отправить» в чате. Если чат не открылся, напишите нам напрямую или позвоните.</p>
+  <h3>Черновик заявки готов</h3>
+  <p>Заявка ещё не отправлена. Нажмите «Отправить» в Telegram. Если чат не открылся, вернитесь к форме и попробуйте снова или свяжитесь с нами напрямую.</p>
+  <p><button type="button" class="btn btn--secondary form-revise">Вернуться к форме</button></p>
   <p>Наш Telegram: <a href="https://t.me/doors_fabrika" target="_blank" rel="noopener">@doors_fabrika</a><br>Или позвоните: <a class="nowrap" href="tel:+79932689322">+7 993 268-93-22</a></p>
 </div>
 </div>
@@ -665,11 +671,11 @@
   <div class="container">
     <div class="footer-grid">
       <nav class="footer-nav" aria-label="Меню в подвале">
-        <a href="index.html">Каталог дверей</a>
+        <a href="./">Каталог дверей</a>
         <a href="pogonazh.html">Погонаж</a>
         <a href="furnitura.html">Фурнитура</a>
         <a href="primerochnaya.html">Примерочная</a>
-        <a href="index.html#about">О нас</a>
+        <a href="./#about">О нас</a>
         <a href="contacts.html">Контакты</a>
       </nav>
       <div class="footer-contacts">
