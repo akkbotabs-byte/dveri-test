@@ -34,7 +34,7 @@
   <param name="Цвет">Белый, Белый шёлк, Серый, Шампань</param>
   <param name="Покрытие">Ламинированное покрытие, Эмаль</param>
 </offer>
-<offer id="vesna" available="true">
+<offer id="vesna" available="false">
   <url>https://www.fabrika-dveri.ru/doors/vesna.html</url>
   <price>3619</price>
   <currencyId>RUB</currencyId>
