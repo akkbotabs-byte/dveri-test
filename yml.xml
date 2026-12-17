@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 12:00">
+<yml_catalog date="2026-12-17 12:00">
 <shop>
   <name>Магазин дверей</name>
   <company>ИП Поветкин Илья Андреевич</company>
@@ -238,7 +238,7 @@
   <param name="Цвет">Белый, Перламутр</param>
   <param name="Покрытие">Ламинированное покрытие</param>
 </offer>
-<offer id="saturn" available="true">
+<offer id="saturn" available="false">
   <url>https://www.fabrika-dveri.ru/doors/saturn.html</url>
   <price>3619</price>
   <currencyId>RUB</currencyId>
